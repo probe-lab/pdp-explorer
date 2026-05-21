@@ -35,7 +35,7 @@
     "dotenv": "^16.4.5",
     "graphql": "^16.11.0",
     "graphql-request": "^7.1.2",
-    "js-cookie": "^3.0.5",
+    "js-cookie": "^3.0.7",
     "lucide-react": "^0.376.0",
     "mini-svg-data-uri": "^1.4.4",
     "multiformats": "^13.3.2",
